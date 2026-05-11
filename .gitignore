@@ -1,0 +1,49 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Runtime
+pids/
+*.pid
+*.seed
+
+# Build output
+dist/
+build/
+.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Uploaded files
+uploads/
+
+# Coverage
+coverage/
+
+# Misc
+*.bak
+*.swp
+
+# OneDrive or sync issues
+~$*
+
+# Lock files (optional)
+# package-lock.json
+# yarn.lock
